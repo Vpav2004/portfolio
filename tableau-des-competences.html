@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0d13">
   <meta name="description" content="Portfolio de Veljko Pavlovic, alternant technicien informatique et étudiant en BTS SIO option SISR.">
-  <title>Tableau de synthèse | Veljko Pavlovic</title>
+  <title>E5 – Support et mise à disposition de services | Veljko Pavlovic</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -16,27 +16,12 @@
     <header class="top">
       <a class="brand" href="index.html"><span class="monogram" aria-hidden="true">VP</span><span>Portfolio<span class="brand-divider"> / </span><strong>Veljko Pavlovic</strong></span></a>
       <nav aria-label="Navigation principale">
-        <a href="index.html">Présentation</a>
+        <a href="index.html">Accueil</a>
         <a href="cv.html">CV</a>
-        <details class="nav-group current">
-          <summary aria-controls="menu-e5">E5<span aria-hidden="true">⌄</span></summary>
-          <div class="nav-panel" id="menu-e5"><div class="nav-panel-content">
-            <a href="tableau-des-competences.html" aria-current="page">Tableau de synthèse</a>
-            <a href="entreprise.html">Mon entreprise</a>
-            <a href="missions.html">Mes missions</a>
-          </div></div>
-        </details>
+        <a href="entreprise.html">Entreprise</a>
+        <a href="tableau-des-competences.html" aria-current="page">E5</a>
         <a href="veille-technologique.html">Veille technologique</a>
-        <details class="nav-group">
-          <summary aria-controls="menu-e6">E6<span aria-hidden="true">⌄</span></summary>
-          <div class="nav-panel" id="menu-e6"><div class="nav-panel-content">
-            <a href="e6.html">Réalisations E6</a>
-            <a href="e6.html#migration">Migration de domaine</a>
-            <a href="e6.html#segmentation">Sécurisation du réseau</a>
-            <a href="tableau-des-competences.html">Tableau de synthèse (E5)</a>
-          </div></div>
-        </details>
-        <a href="mes-projets.html">Mes projets</a>
+        <a href="e6.html">E6</a>
       </nav>
     </header>
     <div class="layout">
@@ -50,14 +35,43 @@
       <button class="button primary cv-download" type="button" data-cv-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg> Visualiser mon CV</button>
     </aside>
       <main id="contenu" tabindex="-1">
-  <div class="page-heading exam-heading"><p class="eyebrow">Épreuve E5 · BTS SIO SISR</p><h1>Tableau de synthèse</h1><p class="lede">Réalisations professionnelles et compétences mobilisées au cours de ma formation et de mon alternance.</p></div>
+  <div class="page-heading exam-heading"><p class="eyebrow">BTS SIO SISR · Épreuve E5</p><h1>Support et mise à disposition de services informatiques</h1><p class="lede">Tableau de synthèse et réalisations professionnelles en formation, en entreprise et dans mes projets personnels.</p></div>
   <section class="card detail-section synthesis-card" id="section-3">
-    <div class="document-header"><div><h2>Tableau des réalisations professionnelles</h2><p class="lede">Session 2027 · Option SISR</p></div><div class="actions"><a class="button ghost" href="assets/documents/tableau-des-competences.pdf" target="_blank" rel="noopener">Ouvrir en plein écran ↗</a><a class="button primary" href="assets/documents/tableau-des-competences.pdf" download>Télécharger le PDF ↓</a></div></div>
+    <div class="document-header"><div><h2>Tableau de synthèse</h2><p class="lede">Session 2027 · Option SISR</p></div><div class="actions"><a class="button ghost" href="assets/documents/tableau-des-competences.pdf" target="_blank" rel="noopener">Ouvrir en plein écran</a><a class="button primary" href="assets/documents/tableau-des-competences.pdf" download>Télécharger le PDF ↓</a></div></div>
     <object class="pdf-preview synthesis-preview" type="application/pdf" data="assets/documents/tableau-des-competences.pdf#view=FitH" aria-label="Tableau de synthèse des réalisations professionnelles"><p>Impossible d’afficher le PDF ici. <a href="assets/documents/tableau-des-competences.pdf">Ouvrir le tableau</a>.</p></object>
+  </section>
+  <section class="e5-missions" id="missions" aria-labelledby="missions-title">
+    <div class="section-title"><h2 id="missions-title">Mes missions et réalisations</h2></div>
+    <nav class="section-nav mission-nav" aria-label="Catégories de missions">
+      <a class="pill" href="#missions-ecole">Missions école</a><a class="pill" href="#missions-entreprise">Missions entreprise</a><a class="pill" href="#projets-personnels">Projets personnels</a>
+    </nav>
+    <section class="card detail-section mission-category" id="missions-ecole">
+      <div class="mission-category-head"><div><p class="eyebrow">Formation · PST&amp;B</p><h2>Missions école</h2><p>Projets réalisés dans le cadre du BTS SIO.</p></div></div>
+      <div class="mission-tab-grid"><a class="mission-tab" href="consolehub.html"><span class="mission-tab-visual"><img src="assets/media/illustration-bd08888b2.avif" alt="" loading="lazy" decoding="async"></span><span class="mission-tab-text"><strong>ConsoleHub</strong><small>Application web · PHP, base de données, HTML, CSS et JavaScript</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="ecole-raid-nas.html"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">RAID</span><span class="mission-tab-text"><strong>RAID 1 et NAS</strong><small>Stockage, redondance et disponibilité des données</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="ecole-reseau-ospf.html"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">OSPF</span><span class="mission-tab-text"><strong>Réseau multi-VLAN avec OSPF et DHCP</strong><small>Cisco Packet Tracer · routage et attribution IP</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="ecole-reseau-vlan.html"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">VLAN</span><span class="mission-tab-text"><strong>Réseau multi-VLAN, DHCP et Wi-Fi</strong><small>Segmentation et commutation de niveau 3</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a></div>
+    </section>
+    <section class="card detail-section mission-category" id="missions-entreprise">
+      <div class="mission-category-head"><div><p class="eyebrow">Alternance · EPI</p><h2>Missions entreprise</h2><p>Activités professionnelles, projets d’évolution et documentation.</p></div></div>
+      <div class="mission-tab-grid"><a class="mission-tab" href="missions.html"><span class="mission-tab-visual"><img src="assets/media/illustration-c030fbe72.avif" alt="" loading="lazy" decoding="async"></span><span class="mission-tab-text"><strong>Mon alternance chez EPI</strong><small>Toutes mes missions, mon poste et l’environnement technique</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#migration"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">AD</span><span class="mission-tab-text"><strong>Migration de domaine</strong><small>Active Directory, accompagnement et continuité de service</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#segmentation"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">NET</span><span class="mission-tab-text"><strong>Segmentation et sécurisation du réseau</strong><small>VLAN, pare-feu, VPN et évolutions post-audit</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-5"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">IT</span><span class="mission-tab-text"><strong>Support utilisateurs</strong><small>Diagnostic et résolution des incidents N1/N2</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-6"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">SI</span><span class="mission-tab-text"><strong>Accompagnement des évolutions du SI</strong><small>Communication et accompagnement des changements</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-7"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">SYS</span><span class="mission-tab-text"><strong>Administration système et réseau</strong><small>Comptes, stratégies de groupe et services</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-8"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">SEC</span><span class="mission-tab-text"><strong>Sécurité informatique</strong><small>Suivi des alertes, conformité et sensibilisation</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-9"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">PARC</span><span class="mission-tab-text"><strong>Déploiement et gestion du parc</strong><small>Préparation, inventaire et maintenance</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-10"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">LAN</span><span class="mission-tab-text"><strong>Aménagement de nouveaux espaces</strong><small>Installation des postes et raccordement réseau</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a>
+<a class="mission-tab" href="missions.html#section-11"><span class="mission-tab-visual mission-tab-mark" aria-hidden="true">D3E</span><span class="mission-tab-text"><strong>Dons et D3E</strong><small>Réemploi, traçabilité et traitement du matériel</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a></div>
+    </section>
+    <section class="card detail-section mission-category" id="projets-personnels">
+      <div class="mission-category-head"><div><h2>Projets personnels</h2><p>Expérimentations techniques en autonomie, en complément de ma formation.</p></div></div>
+      <div class="mission-tab-grid"><a class="mission-tab" href="homelab.html"><span class="mission-tab-visual"><img src="assets/media/illustration-7b288074f.avif" alt="" loading="lazy" decoding="async"></span><span class="mission-tab-text"><strong>Homelab</strong><small>Virtualisation, réseau, stockage, VPN et services systèmes</small></span><span class="mission-tab-arrow" aria-hidden="true">→</span></a></div>
+    </section>
   </section>
   <section class="card detail-section" id="bloc-e5"><h2>Les six compétences du bloc E5</h2><p class="lede">Le tableau associe les réalisations et leurs documents aux domaines de compétences du référentiel.</p>
     <div class="exam-skill-grid"><div class="exam-skill">Gérer le patrimoine informatique</div><div class="exam-skill">Répondre aux incidents et aux demandes d’assistance et d’évolution</div><div class="exam-skill">Développer la présence en ligne de l’organisation</div><div class="exam-skill">Travailler en mode projet</div><div class="exam-skill">Mettre à disposition des utilisateurs un service informatique</div><div class="exam-skill">Organiser son développement professionnel</div></div>
-    <div class="actions"><a class="button ghost" href="missions.html">Voir mes missions</a><a class="button ghost" href="mes-projets.html">Voir mes projets</a><a class="button ghost" href="e6.html">Voir les réalisations E6</a></div>
   </section>
 </main>
     </div>
