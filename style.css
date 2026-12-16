@@ -272,3 +272,6 @@ footer a{text-decoration:none}
 .mission-callout>.actions{margin:0;flex-shrink:0}.mission-callout{flex-wrap:wrap}
 @media(max-width:850px){.mission-tab-grid{grid-template-columns:1fr}}
 @media(max-width:580px){.e6-pending-grid{grid-template-columns:1fr}.mission-tab{min-height:82px;padding:10px;gap:9px}.mission-tab-visual{width:45px;height:45px;flex-basis:45px}.mission-tab-text strong{font-size:.9rem}}
+
+/* Missions entreprise : liste complémentaire repliée */
+.other-missions{margin-top:12px}.other-missions>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:10px 16px;border:1px solid #405b7f;border-radius:10px;background:#1a2a41;color:#c5dcff;font-size:.88rem;font-weight:650;cursor:pointer;transition:background .18s,border-color .18s}.other-missions>summary::-webkit-details-marker{display:none}.other-missions>summary:hover,.other-missions>summary:focus-visible{background:#263b59;border-color:#79a9ff}.other-missions>summary svg{flex-shrink:0;transition:transform .18s}.other-missions[open]>summary svg{transform:rotate(180deg)}.other-missions-grid{margin-top:12px}.other-missions:not([open])>.other-missions-grid{display:none}@media(prefers-reduced-motion:reduce){.other-missions>summary,.other-missions>summary svg{transition:none}}
